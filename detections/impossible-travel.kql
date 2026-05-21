@@ -1,0 +1,6 @@
+// Rule name: impossible-travel
+// MITRE: T1078 Valid Accounts
+// Description: Detect sign-ins that do not fit the expected location or travel pattern for a single account.
+// Author: Sunny Nguyen
+// TODO: Paste the KQL for this rule here.
+

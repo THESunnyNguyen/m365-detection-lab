@@ -1,0 +1,32 @@
+# PowerShell transcripts and logs
+*.ps1transcript
+*.transcript
+*.log
+Transcript*
+PowerShell_transcript*.txt
+
+# Secrets and local configuration
+*secret*
+*credential*
+*.env
+*.local
+*.local.*
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# OS junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Local-only directories
+/local/
+/private/
+
+# Common temp files
+*.tmp
+*.bak
+*.swp
+

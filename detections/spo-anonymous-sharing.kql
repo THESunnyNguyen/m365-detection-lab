@@ -1,0 +1,6 @@
+// Rule name: spo-anonymous-sharing
+// MITRE: T1567.002 Exfiltration to Cloud Storage
+// Description: Detect sharing changes that expose files to anonymous or external access.
+// Author: Sunny Nguyen
+// TODO: Paste the KQL for this rule here.
+

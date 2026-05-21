@@ -1,0 +1,6 @@
+// Rule name: bec-correlation-signin-to-inbox-rule
+// MITRE: T1078 Valid Accounts; T1114.003 Email Forwarding Rule
+// Description: Correlate suspicious sign-ins with mailbox-rule changes to surface a likely BEC chain.
+// Author: Sunny Nguyen
+// TODO: Paste the KQL for this rule here.
+

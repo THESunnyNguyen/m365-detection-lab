@@ -1,0 +1,6 @@
+// Rule name: malicious-inbox-rule
+// MITRE: T1114.003 Email Forwarding Rule
+// Description: Detect inbox-rule creation, mail redirection, or forwarding changes that can support BEC.
+// Author: Sunny Nguyen
+// TODO: Paste the KQL for this rule here.
+

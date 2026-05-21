@@ -1,0 +1,5 @@
+displayName,userPrincipalName,department,privilegeTier,isHighValueTarget,groupMembership
+Sunny Nguyen,sunny.nguyen@contoso.com,Leadership,Tier0,true,Exec-Review
+Avery Chen,avery.chen@contoso.com,Finance,Tier1,true,Finance-Approvers
+Jordan Patel,jordan.patel@contoso.com,IT,Tier1,false,IT-Admins
+Morgan Reed,morgan.reed@contoso.com,Sales,Tier2,false,Sales-Users

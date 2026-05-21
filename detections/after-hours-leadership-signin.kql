@@ -1,0 +1,6 @@
+// Rule name: after-hours-leadership-signin
+// MITRE: T1078 Valid Accounts
+// Description: Detect sign-ins to leadership accounts outside the normal business window.
+// Author: Sunny Nguyen
+// TODO: Paste the KQL for this rule here.
+

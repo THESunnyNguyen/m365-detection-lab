@@ -1,0 +1,6 @@
+// Rule name: spo-mass-download
+// MITRE: T1213 Data from Information Repositories
+// Description: Detect bulk file download or access patterns in SharePoint and OneDrive.
+// Author: Sunny Nguyen
+// TODO: Paste the KQL for this rule here.
+
